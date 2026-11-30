@@ -296,5 +296,20 @@
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
   }
-  
+  /* БРУТАЛНИ ЛАМПИЧКИ ПО КАБЕЛА */
+.xmas-cable {
+  position: absolute; left: 0; width: 100%; height: 24px;
+  background: transparent;
+  pointer-events: none; z-index: 40;
+}
+.xmas-cable-top { top: -18px; }
+.xmas-cable-bottom { bottom: -18px; transform: rotate(180deg); }
+.xmas-bulb {
+  position: absolute; top: 16px; width: 18px; height: 24px;
+  border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+}
+.xmas-bulb::before {
+  content: ""; position: absolute; top: -8px; left: 50%;
+  width: 3px; height: 8px; background: #111; margin-left: -1px;
+}
 }

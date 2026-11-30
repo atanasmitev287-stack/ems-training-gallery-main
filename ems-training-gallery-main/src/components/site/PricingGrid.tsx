@@ -18,6 +18,28 @@ export function PricingGrid() {
                 : "border-border bg-surface",
             )}
           >
+            {plan.featured && (
+  <>
+    <div style={{ position: 'absolute', top: '-8px', left: 0, width: '100%', height: '3px', background: '#111', zIndex: 39 }} />
+    <div style={{ position: 'absolute', top: '-16px', left: 0, width: '100%', display: 'flex', justifyContent: 'space-between', padding: '0 16px', zIndex: 40 }}>
+      <span style={{ width: '18px', height: '24px', borderRadius: '50%', background: '#ff2d55', boxShadow: '0 0 16px #ff2d55' }} />
+      <span style={{ width: '18px', height: '24px', borderRadius: '50%', background: '#ffd60a', boxShadow: '0 0 16px #ffd60a', marginTop: '6px' }} />
+      <span style={{ width: '18px', height: '24px', borderRadius: '50%', background: '#34c759', boxShadow: '0 0 16px #34c759' }} />
+      <span style={{ width: '18px', height: '24px', borderRadius: '50%', background: '#ff2d55', boxShadow: '0 0 16px #ff2d55', marginTop: '6px' }} />
+      <span style={{ width: '18px', height: '24px', borderRadius: '50%', background: '#ffd60a', boxShadow: '0 0 16px #ffd60a' }} />
+      <span style={{ width: '18px', height: '24px', borderRadius: '50%', background: '#34c759', boxShadow: '0 0 16px #34c759', marginTop: '6px' }} />
+    </div>
+    <div style={{ position: 'absolute', bottom: '-8px', left: 0, width: '100%', height: '3px', background: '#111', zIndex: 39 }} />
+    <div style={{ position: 'absolute', bottom: '-16px', left: 0, width: '100%', display: 'flex', justifyContent: 'space-between', padding: '0 16px', zIndex: 40 }}>
+      <span style={{ width: '18px', height: '24px', borderRadius: '50%', background: '#34c759', boxShadow: '0 0 16px #34c759' }} />
+      <span style={{ width: '18px', height: '24px', borderRadius: '50%', background: '#ff2d55', boxShadow: '0 0 16px #ff2d55', marginTop: '6px' }} />
+      <span style={{ width: '18px', height: '24px', borderRadius: '50%', background: '#ffd60a', boxShadow: '0 0 16px #ffd60a' }} />
+      <span style={{ width: '18px', height: '24px', borderRadius: '50%', background: '#34c759', boxShadow: '0 0 16px #34c759', marginTop: '6px' }} />
+      <span style={{ width: '18px', height: '24px', borderRadius: '50%', background: '#ff2d55', boxShadow: '0 0 16px #ff2d55' }} />
+      <span style={{ width: '18px', height: '24px', borderRadius: '50%', background: '#ffd60a', boxShadow: '0 0 16px #ffd60a', marginTop: '6px' }} />
+    </div>
+  </>
+)}
       
             {plan.featured && (
               <span className="absolute right-0 top-0 bg-primary px-4 py-1.5 text-[0.65rem] font-bold uppercase tracking-[0.2em] text-primary-foreground">
