@@ -14,10 +14,11 @@ export function PricingGrid() {
             className={cn(
               "relative flex h-full flex-col overflow-hidden rounded-sm border p-8 transition-transform duration-500 hover:-translate-y-1 sm:p-10",
               plan.featured
-                ? "border-primary bg-surface-gradient shadow-gold"
+                ? "border- border-white bg-surface-gradient shadow-[0_0_25px_rgba(255,255,255,0.9)]"
                 : "border-border bg-surface",
             )}
           >
+      
             {plan.featured && (
               <span className="absolute right-0 top-0 bg-primary px-4 py-1.5 text-[0.65rem] font-bold uppercase tracking-[0.2em] text-primary-foreground">
                 {plan.badge ?? "Популярен"}

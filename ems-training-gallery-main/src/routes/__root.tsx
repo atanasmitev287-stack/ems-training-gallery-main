@@ -17,6 +17,7 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 
 function NotFoundComponent() {
   return (
+    
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
         <h1 className="text-7xl font-bold text-foreground">404</h1>
@@ -135,6 +136,22 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
+            <div style={{ position: 'fixed', top: 0, left: 0, width: '100%', height: '100%', pointerEvents: 'none', zIndex: 9998, overflow: 'hidden' }}>
+        <span style={{ position: 'absolute', left: '2%', fontSize: '14px', color: 'white', opacity: 0.9, animation: 'snowOne 11s linear infinite' }}>❄</span>
+        <span style={{ position: 'absolute', left: '10%', fontSize: '18px', color: 'white', opacity: 0.8, animation: 'snowOne 14s linear infinite', animationDelay: '2s' }}>❄</span>
+        <span style={{ position: 'absolute', left: '18%', fontSize: '12px', color: 'white', opacity: 0.9, animation: 'snowOne 9s linear infinite', animationDelay: '4s' }}>❄</span>
+        <span style={{ position: 'absolute', left: '26%', fontSize: '16px', color: 'white', opacity: 0.8, animation: 'snowOne 12s linear infinite', animationDelay: '1s' }}>❄</span>
+        <span style={{ position: 'absolute', left: '34%', fontSize: '14px', color: 'white', opacity: 0.9, animation: 'snowOne 15s linear infinite', animationDelay: '3s' }}>❄</span>
+        <span style={{ position: 'absolute', left: '42%', fontSize: '20px', color: 'white', opacity: 0.8, animation: 'snowOne 10s linear infinite', animationDelay: '5s' }}>❄</span>
+        <span style={{ position: 'absolute', left: '50%', fontSize: '13px', color: 'white', opacity: 0.9, animation: 'snowOne 13s linear infinite', animationDelay: '0.5s' }}>❄</span>
+        <span style={{ position: 'absolute', left: '58%', fontSize: '17px', color: 'white', opacity: 0.8, animation: 'snowOne 11s linear infinite', animationDelay: '6s' }}>❄</span>
+        <span style={{ position: 'absolute', left: '66%', fontSize: '15px', color: 'white', opacity: 0.9, animation: 'snowOne 9s linear infinite', animationDelay: '2.5s' }}>❄</span>
+        <span style={{ position: 'absolute', left: '74%', fontSize: '19px', color: 'white', opacity: 0.8, animation: 'snowOne 14s linear infinite', animationDelay: '4.5s' }}>❄</span>
+        <span style={{ position: 'absolute', left: '82%', fontSize: '14px', color: 'white', opacity: 0.9, animation: 'snowOne 12s linear infinite', animationDelay: '1.5s' }}>❄</span>
+        <span style={{ position: 'absolute', left: '90%', fontSize: '16px', color: 'white', opacity: 0.8, animation: 'snowOne 10s linear infinite', animationDelay: '3.5s' }}>❄</span>
+        <span style={{ position: 'absolute', left: '96%', fontSize: '13px', color: 'white', opacity: 0.9, animation: 'snowOne 13s linear infinite', animationDelay: '5.5s' }}>❄</span>
+      </div>
+      <style>{`@keyframes snowOne { 0% { transform: translateY(-30px); opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } 100% { transform: translateY(110vh); opacity: 0; } }`}</style>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <a
         href="#content"
