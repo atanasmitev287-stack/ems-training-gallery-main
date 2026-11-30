@@ -57,7 +57,13 @@ export function PricingGrid() {
               {plan.features.map((f, k) => (
                 <li key={`${f}-${k}`} className="flex gap-3 text-sm text-muted-foreground">
                   <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                  {f}
+                  {f.includes('КОЛЕДНА') ? (
+  <span>
+    {f.replace('КОЛЕДНА ПРОМОЦИЯ', '')}
+    <span style={{ color: '#ff2d55', fontWeight: 'bold' }}>КОЛЕДНА</span>{' '}
+    <span style={{ color: '#34c759', fontWeight: 'bold' }}>ПРОМОЦИЯ</span>
+  </span>
+) : f}
                 </li>
               ))}
             </ul>
